@@ -76,6 +76,7 @@ Attach this to your Node Group Role.
 
 5️⃣ Update Node Group Scaling Config
 Set your min/max/desired node counts for the autoscaler:
+Change cluster name and node group name
 
 aws eks update-nodegroup-config \
   --cluster-name naresh \
