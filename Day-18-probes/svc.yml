@@ -9,4 +9,4 @@ spec:
     - protocol: TCP
       port: 80         # Port exposed by the service
       targetPort: 80   # Port on the container (nginx)
-  type: ClusterIP      # Internal service (change to NodePort or LoadBalancer if needed)
+  type: LoadBalancer      # Internal service (change to NodePort or LoadBalancer if needed)
